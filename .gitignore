@@ -5,8 +5,12 @@
 __pycache__/
 *.pyc
 
-# Regenerable large data
-*/OMA/
-*/PANTHER/
-*/alphafold/
-*/tree/
+# Per-gene results & downloaded data -- regenerable via the pipeline.
+# (Add a line here when a new gene is added to GOI.tsv.)
+SPBC115.03/
+SPAPB1A10.12c/
+SPCC1494.08c/
+
+# Generated data & analysis notes
+4_pocket_screening/docking_substrates.tsv
+paper.md
